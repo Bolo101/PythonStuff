@@ -269,11 +269,5 @@ Your mean absolute error for the in-sample data was about 500 dollars.  Out-of-s
 This is the difference between a model that is almost exactly right, and one that is unusable for most practical purposes.  As a point of reference, the average home value in the validation data is 1.1 million dollars.  So the error in new data is about a quarter of the average home value. 
 
 There are many ways to improve this model, such as experimenting to find better features or different model types. 
-# Your Turn
-Before we look at improving this model, try **[Model Validation](https://www.kaggle.com/kernels/fork/1259097)** for yourself.
----
 
 
-
-
-*Have questions or comments? Visit the [course discussion forum](https://www.kaggle.com/learn/intro-to-machine-learning/discussion) to chat with other learners.*
